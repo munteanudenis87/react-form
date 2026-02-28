@@ -39,7 +39,7 @@ export default function Articoli() {
                     type="text"
                     value={newTasks}
                     onChange={event => {
-                        setNewTask(event.target.value);
+                        setNewTasks(event.target.value);
                     }} 
                 />
                 <button className="add-btn" type="submit">
